@@ -4,7 +4,7 @@
 Plugin Name: ProudCity Admin Menu
 Plugin URI: https://proudcity.com
 Description: Builds out the WP Admin Menu in the order we want with the styles to suit our theme
-Version: 2026.03.18.0902
+Version: 2026.11.30.1336
 Author: ProudCity
 Author URI: https://proudcity.com
 License: GPLv2 or later
@@ -537,7 +537,12 @@ class ProudCity_Admin_Menu
         }
 
         // hacking the Staff Members menu
-        $submenu['edit.php?post_type=staff-member'][5][0] = 'All Contacts';
+        // Only rename an existing entry. Users who can't see Contacts have no
+        // [5] here, and writing to it created a slug-less stub that made core's
+        // menu loops warn "Undefined array key 2" (wp-proudcity#3039).
+        if ( isset( $submenu['edit.php?post_type=staff-member'][5] ) ) {
+            $submenu['edit.php?post_type=staff-member'][5][0] = 'All Contacts';
+        }
 
         // @todo get each item I know about in a variable
         // @todo put regular items in the order we want
