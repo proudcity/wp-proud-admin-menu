@@ -95,6 +95,18 @@ body:not(.role-admin) #adminmenu .update-plugins{display:none;}
 		color: $color-sidebar-link;
 	} // dashicons-before
 
+	// Core/Modern-scheme rules out-specify the colour rules above in these states, which turns SVG icons from other plugins white on a light background. Load order: our CSS prints after core admin-menu.css, so equal specificity wins.
+	li.current div.wp-menu-image,
+	li.opensub > a.menu-top div.wp-menu-image,
+	li.wp-has-current-submenu.opensub div.wp-menu-image{
+		color:black;
+	}
+
+	// Analytics uses an <img> icon; core adds 9px top padding, which sat it about 8px below its label.
+	#toplevel_page_pc-analytics .wp-menu-image img{
+		padding-top:1px;
+	}
+
 	#collapse-menu{display:none;}
 
 

@@ -1,5 +1,13 @@
 # Change Log
 
+## 2026.12.28.1100
+
+**Fixed**
+- WordPress 7.2 admin menu: icon colour in the current, open-submenu and current-submenu states. Core rules out-specified ours, so SVG icons not on our hide list (for example another plugin's menu item) turned white on a light background. Added `li.current`, `li.opensub > a.menu-top` and `li.wp-has-current-submenu.opensub` `div.wp-menu-image` rules with black text. The `:before` glyph colours are unchanged.
+- Analytics menu icon (an `<img>`) sat about 8px below its label because core adds 9px top padding. Set it to 1px. This was low on 7.1.5 too, so it is not a 7.2 regression.
+
+References: https://github.com/proudcity/wp-proudcity/issues/3055
+
 ## 2026.12.28.1020
 
 **Fixed**
