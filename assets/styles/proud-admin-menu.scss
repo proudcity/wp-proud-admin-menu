@@ -45,6 +45,7 @@ body:not(.role-admin) #adminmenu .update-plugins{display:none;}
 			background-color: $color-sidebar-hover;
 			color: black;
 
+			div.wp-menu-image,
 			div.wp-menu-image:before{
 				color:black;
 			}
@@ -54,6 +55,7 @@ body:not(.role-admin) #adminmenu .update-plugins{display:none;}
 			background-color:black;
 			color:white;
 
+			div.wp-menu-image,
 			div.wp-menu-image:before{
 				color:white;
 			}
@@ -66,6 +68,7 @@ body:not(.role-admin) #adminmenu .update-plugins{display:none;}
 			background-color: $color-sidebar-hover;
 			color:black;
 
+			div.wp-menu-image,
 			div.wp-menu-image:before,
 			.dashicons-before{
 				color:black;
@@ -81,10 +84,12 @@ body:not(.role-admin) #adminmenu .update-plugins{display:none;}
 			color:black;
 		}
 
+		div.wp-menu-image,
 		div.wp-menu-image:before{color:black;}
 
 	} // li.opensub
 
+	div.wp-menu-image,
 	div.wp-menu-image:before,
 	.dashicons-before{
 		color: $color-sidebar-link;
@@ -138,6 +143,7 @@ body:not(.role-admin) #adminmenu .update-plugins{display:none;}
 
 			ul>li>a{padding:10px 12px;}
 
+			div.wp-menu-image,
 			div.wp-menu-image:before{color:black;}
 
 			a.wp-has-current-submenu{
@@ -216,6 +222,37 @@ body:not(.role-admin) #adminmenu .update-plugins{display:none;}
 /** instead of the custom icons listed below. 										**/
 $font-size: 1.2em;
 #adminmenu{
+	// WP 7.2 renders core Dashicons as inline SVG; hide it so only the Font Awesome glyph shows.
+	.menu-icon-agency .dashicons-before svg,
+	.menu-icon-dashboard .dashicons-before svg,
+	.menu-icon-document .dashicons-before svg,
+	.menu-icon-event .dashicons-before svg,
+	.menu-icon-issue .dashicons-before svg,
+	.menu-icon-media .dashicons-before svg,
+	.menu-icon-meeting .dashicons-before svg,
+	.menu-icon-mpp-gallery .dashicons-before svg,
+	.menu-icon-page .dashicons-before svg,
+	.menu-icon-payment .dashicons-before svg,
+	.menu-icon-plugins .dashicons-before svg,
+	.menu-icon-post .dashicons-before svg,
+	.menu-icon-proud_location .dashicons-before svg,
+	.menu-icon-proud-topic .dashicons-before svg,
+	.menu-icon-pw_policies .dashicons-before svg,
+	.menu-icon-settings .dashicons-before svg,
+	.menu-icon-staff-member .dashicons-before svg,
+	.menu-icon-tools .dashicons-before svg,
+	.menu-icon-users .dashicons-before svg,
+	.menu-view-site .dashicons-before svg,
+	.menu-wp-customizer .dashicons-before svg,
+	.menu-wp-menu .dashicons-before svg,
+	.toplevel_page_pc_tools .dashicons-before svg,
+	.toplevel_page_proud_dashboard .dashicons-before svg,
+	.toplevel_page_proudsettings .dashicons-before svg,
+	.toplevel_page_publishpress-future .dashicons-before svg,
+	.toplevel_page_service-center .dashicons-before svg{
+		display:none;
+	}
+
 
 	.menu-wp-menu .dashicons-before:before{
 		content: '\f0c9';

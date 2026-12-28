@@ -1,5 +1,12 @@
 # Change Log
 
+## 2026.12.28.0845
+
+**Fixed**
+- WordPress 7.2 admin menu icons: core Dashicons now render as inline SVG. Added `div.wp-menu-image` to the menu icon colour rules so the SVG takes the sidebar colours, and hid the SVG on every item that gets a Font Awesome glyph so each item shows one icon.
+
+References: https://github.com/proudcity/wp-proudcity/issues/3055
+
 ## 2026.11.30.1336
 
 **Fixed**
