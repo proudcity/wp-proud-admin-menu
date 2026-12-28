@@ -1,5 +1,12 @@
 # Change Log
 
+## 2026.12.28.0910
+
+**Fixed**
+- WordPress 7.2 admin menu: also hide the core SVG on the Questions, Appearance and Job Listings items, which have a glyph from our CSS or the WP Job Manager font. It was only hidden by overflow clipping.
+
+References: https://github.com/proudcity/wp-proudcity/issues/3055
+
 ## 2026.12.28.0845
 
 **Fixed**
