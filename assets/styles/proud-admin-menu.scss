@@ -256,6 +256,11 @@ $font-size: 1.2em;
 		display:none;
 	}
 
+	// WP 7.2 core makes svg-icon boxes flex with align-items:center. Our Font Awesome :before glyphs were built for top-aligned block layout, so pin them to the top. SVG-only items keep margin:auto and stay centred.
+	div.wp-menu-image.svg-icon{
+		align-items:flex-start;
+	}
+
 
 	.menu-wp-menu .dashicons-before:before{
 		content: '\f0c9';

@@ -1,5 +1,12 @@
 # Change Log
 
+## 2026.12.28.1020
+
+**Fixed**
+- WordPress 7.2 admin menu: Font Awesome icons sat 7-8px low next to their labels because core now vertically centres `.wp-menu-image.svg-icon`. Pinned those boxes to `align-items: flex-start`.
+
+References: https://github.com/proudcity/wp-proudcity/issues/3055
+
 ## 2026.12.28.0910
 
 **Fixed**
